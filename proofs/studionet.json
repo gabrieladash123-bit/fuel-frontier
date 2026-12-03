@@ -1,0 +1,201 @@
+{
+  "network": "studionet",
+  "revision": "0af495232b48ccb4c125ef5a16a10ab3134c77c5",
+  "source_sha256": "1b402ef2ca6917c63bc47aa36daa6cf1dabb14bf5873244ef78b896c49cf4d9a",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0x969fB5bbd9c700FB425841D435cB07D41B1AD494",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0xb52c8e13716dbaf2b63863d9530148e525ab49cd17103d2ba9a3a605e2944444",
+      "hash": "0xb52c8e13716dbaf2b63863d9530148e525ab49cd17103d2ba9a3a605e2944444",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "build-epa-frontier",
+      "sender": "0x9050b5F115b45f8e17e454cA744B3af470f9CaC9",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x72651a61def2dc6c307e76b2ea13341b69df8a8ce734ebb3476283189d5ae5fb",
+      "hash": "0x72651a61def2dc6c307e76b2ea13341b69df8a8ce734ebb3476283189d5ae5fb",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "id": "db1745a737a71ec581a9014dcb30f7b7efe41a9052509212aac607e8e5a38f4d",
+        "knots": [
+          {
+            "city_fraction": [
+              0,
+              1
+            ],
+            "winners": [
+              47350
+            ]
+          },
+          {
+            "city_fraction": [
+              969,
+              4217
+            ],
+            "winners": [
+              47243,
+              47350
+            ]
+          },
+          {
+            "city_fraction": [
+              1,
+              1
+            ],
+            "winners": [
+              47243
+            ]
+          }
+        ],
+        "open_intervals": [
+          [
+            47350
+          ],
+          [
+            47243
+          ]
+        ],
+        "vehicles": [
+          {
+            "city_mpg": 53,
+            "highway_mpg": 54,
+            "id": 46868,
+            "make": "Kia",
+            "model": "Niro FE",
+            "source": "https://www.fueleconomy.gov/ws/rest/vehicle/46868",
+            "year": 2024
+          },
+          {
+            "city_mpg": 57,
+            "highway_mpg": 56,
+            "id": 47243,
+            "make": "Toyota",
+            "model": "Prius",
+            "source": "https://www.fueleconomy.gov/ws/rest/vehicle/47243",
+            "year": 2024
+          },
+          {
+            "city_mpg": 51,
+            "highway_mpg": 58,
+            "id": 47350,
+            "make": "Hyundai",
+            "model": "Elantra Hybrid Blue",
+            "source": "https://www.fueleconomy.gov/ws/rest/vehicle/47350",
+            "year": 2024
+          }
+        ]
+      }
+    }
+  ],
+  "contract": "0x8e409C59C17a274Bc091fE4e430092287C9Bf2C5",
+  "readback": {
+    "id": "db1745a737a71ec581a9014dcb30f7b7efe41a9052509212aac607e8e5a38f4d",
+    "crossing": {
+      "city_fraction": [
+        969,
+        4217
+      ],
+      "winners": [
+        47243,
+        47350
+      ]
+    },
+    "quotes": [
+      {
+        "city": 0,
+        "total": 1,
+        "quote": {
+          "city_fraction": [
+            0,
+            1
+          ],
+          "gallons_per_100_miles": [
+            50,
+            29
+          ],
+          "winners": [
+            47350
+          ]
+        }
+      },
+      {
+        "city": 9689,
+        "total": 42170,
+        "quote": {
+          "city_fraction": [
+            9689,
+            42170
+          ],
+          "gallons_per_100_miles": [
+            11092465,
+            6236943
+          ],
+          "winners": [
+            47350
+          ]
+        }
+      },
+      {
+        "city": 969,
+        "total": 4217,
+        "quote": {
+          "city_fraction": [
+            969,
+            4217
+          ],
+          "gallons_per_100_miles": [
+            7500,
+            4217
+          ],
+          "winners": [
+            47243,
+            47350
+          ]
+        }
+      },
+      {
+        "city": 9691,
+        "total": 42170,
+        "quote": {
+          "city_fraction": [
+            9691,
+            42170
+          ],
+          "gallons_per_100_miles": [
+            11969995,
+            6730332
+          ],
+          "winners": [
+            47243
+          ]
+        }
+      },
+      {
+        "city": 1,
+        "total": 1,
+        "quote": {
+          "city_fraction": [
+            1,
+            1
+          ],
+          "gallons_per_100_miles": [
+            100,
+            57
+          ],
+          "winners": [
+            47243
+          ]
+        }
+      }
+    ]
+  }
+}
